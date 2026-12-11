@@ -88,7 +88,7 @@ I am always open to research discussions — feel free to reach out!
 ## 📝 Publications and Preprints
 (\* denotes equal contribution.)
 
-<img src="https://img.shields.io/badge/citations-664-blue?style=flat-square&logo=google-scholar"> <img src="https://img.shields.io/badge/h--index-8-brightgreen?style=flat-square"> <img src="https://img.shields.io/badge/i10--index-8-orange?style=flat-square">
+<img src="https://img.shields.io/badge/citations-744-blue?style=flat-square&logo=google-scholar"> <img src="https://img.shields.io/badge/h--index-9-brightgreen?style=flat-square"> <img src="https://img.shields.io/badge/i10--index-9-orange?style=flat-square">
 
 ### First-author Publications
 
