@@ -86,8 +86,8 @@ html { font-size: 14px; }
 
 /* Venue tags */
 .venue { display: inline-block; padding: 2px 8px; border-radius: 4px; font-size: 0.85em; font-weight: 600; white-space: nowrap; }
-.venue-pub { background: #d4edda; color: #155724; }
-.venue-oral { background: #fff3cd; color: #856404; }
+/* Accepted papers (incl. Oral) share one yellow; preprints are blue. */
+.venue-pub, .venue-oral { background: #fff3cd; color: #856404; }
 .venue-review { background: #cce5ff; color: #004085; }
 
 /* Publication entries: title + venue / authors / topic + resource links */
@@ -108,11 +108,8 @@ html { font-size: 14px; }
 
 /* Research-topic tags (pill-shaped, so they read differently from venue tags) */
 .topic { display: inline-block; padding: 1px 10px; margin-right: 8px; border-radius: 999px; font-size: 0.8em; font-weight: 600; white-space: nowrap; }
-.topic-agent { background: #ebe5fb; color: #4b379a; }
-.topic-retrieval { background: #d7f0ec; color: #0b5f56; }
-.topic-efficient { background: #ffe4d2; color: #94410f; }
-.topic-training { background: #e4e8ee; color: #36465a; }
-.topic-eval { background: #fbdfee; color: #93235c; }
+/* All topic pills share one muted color so venue badges stay the only accent. */
+.topic-agent, .topic-retrieval, .topic-efficient, .topic-training, .topic-eval { background: #eceef5; color: #46506b; }
 
 /* News list — scrollable timeline */
 .news-list {

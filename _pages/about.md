@@ -38,6 +38,7 @@ I am always open to research discussions — feel free to reach out!
 ## 🎉 News
 
 <ul class="news-list">
+  <li><span class="news-date">[2026.12]</span> Two First-Authored papers accepted by <strong>ICLR 2027</strong>: <a href="https://arxiv.org/abs/2609.33295"><strong><em>TraceDance</em></strong></a> (<a href="https://arxiv.org/abs/2609.33295">📄 Paper</a> / <a href="https://zhishanq.github.io/TraceDance/">🌐 Website</a>) & <a href="https://arxiv.org/abs/2605.29648"><strong><em>CorVer</em></strong></a> (co-first, <a href="https://arxiv.org/abs/2605.29648">📄 Paper</a> / <a href="https://github.com/shichengf/CorVer">📦 Code</a>)! 🎉</li>
   <li><span class="news-date">[2026.11]</span> New paper (co-first): <a href="https://arxiv.org/abs/2611.13336"><strong><em>Veritas</em></strong></a> — A Verifier Generation Harness for Agent Tasks. <a href="https://arxiv.org/abs/2611.13336">📄 Paper</a></li>
   <li><span class="news-date">[2026.10]</span> Invited by <span class="nowrap"><img src="../images/Apple_logo_PNG1.png" class="inline-logo" alt="Apple"> <strong>Apple</strong></span> to give a research talk on <a href="https://zhishanq.github.io/TraceDance/"><strong><em>TraceDance</em></strong></a>! 🎤</li>
   <li><span class="news-date">[2026.10]</span> Excited to share that I'm joining <span class="nowrap"><img src="../images/microsoft.svg" class="inline-logo" alt="Microsoft"> <strong>Microsoft’s</strong></span> <strong>CoreAI - GitHub Copilot</strong> team as a <strong>student researcher</strong>, working on coding agents post-training and evaluation!</li>
@@ -93,7 +94,7 @@ I am always open to research discussions — feel free to reach out!
 ### First-author Publications
 
 <div class="pub">
-  <div class="pub-title"><a href="https://arxiv.org/abs/2609.33295">TraceDance: An Automated System for Building Agent Behavior Benchmarks from Real-World Agent Deployment Traces</a> <span class="venue venue-review">Preprint 2026</span></div>
+  <div class="pub-title"><a href="https://arxiv.org/abs/2609.33295">TraceDance: An Automated System for Building Agent Behavior Benchmarks from Real-World Agent Deployment Traces</a> <span class="venue venue-pub">ICLR 2027</span></div>
   <div class="pub-authors"><strong>Dehai Min</strong>, Daoan Zhang, Yiming Zeng, Huayi Zhang et al.</div>
   <div class="pub-links"><span class="topic topic-agent">Agent Evaluation</span> <a href="https://zhishanq.github.io/TraceDance/">🌐 Website</a></div>
 </div>
@@ -129,7 +130,7 @@ I am always open to research discussions — feel free to reach out!
 </div>
 
 <div class="pub">
-  <div class="pub-title"><a href="https://arxiv.org/abs/2605.29648">Verifiable Rewards Beyond Math and Code: Lightweight Corpus-Grounded Process Supervision for Factual Question Answering</a> <span class="venue venue-review">Preprint 2026</span></div>
+  <div class="pub-title"><a href="https://arxiv.org/abs/2605.29648">Verifiable Rewards Beyond Math and Code: Lightweight Corpus-Grounded Process Supervision for Factual Question Answering</a> <span class="venue venue-pub">ICLR 2027</span></div>
   <div class="pub-authors">Shicheng Fan*, Haochang Hao*, <strong>Dehai Min</strong>*, Weihao Liu et al.</div>
   <div class="pub-links"><span class="topic topic-training">Post-Training</span> <a href="https://github.com/shichengf/CorVer">📦 Code</a> <img src="https://img.shields.io/github/stars/shichengf/CorVer?style=social&label=Stars"></div>
 </div>
