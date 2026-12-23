@@ -78,7 +78,7 @@ I am always open to research discussions — feel free to reach out!
 
 <div class="edu-row">
   <img src="../images/Microsoft_logo.svg" width="100" style="vertical-align: middle;">
-  <div class="edu-info"><strong>Microsoft</strong> , <em>10/2026 - </em><br>Student Researcher , United States · Remote<br>CoreAI - GitHub Copilot Team.<br>Coding agents post-training and evaluation.</div>
+  <div class="edu-info"><strong>Microsoft</strong> , <em>10/2026 - </em><br>Student Researcher , United States<br>CoreAI - GitHub Copilot Team.<br>Coding agents post-training and Post-deployment RSI.</div>
 </div>
 
 <div class="edu-row">
