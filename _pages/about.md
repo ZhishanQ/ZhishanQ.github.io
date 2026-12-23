@@ -83,7 +83,7 @@ I am always open to research discussions — feel free to reach out!
 
 <div class="edu-row">
   <img src="../images/ByteDance_logo.svg" width="100" style="vertical-align: middle;">
-  <div class="edu-info"><strong>ByteDance-Seed</strong> , <em>05/2026 - 08/2026</em><br>Research Scientist Intern , San Jose, California<br>Seed Agent Model-as-a-Service (MaaS) Team.<br>Data flywheel from deployment trajectories back into Seed/Doubao agent evaluation and environment.</div>
+  <div class="edu-info"><strong>ByteDance-Seed</strong> , <em>05/2026 - 08/2026</em><br>Research Scientist Intern , San Jose, California<br>Seed Agent Model-as-a-Service (MaaS) Team.<br>Research: <a href="https://arxiv.org/abs/2609.33295"><strong><em>TraceDance</em></strong></a> [ICLR 2027]</div>
 </div>
 
 ## 📝 Publications and Preprints
