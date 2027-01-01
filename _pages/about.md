@@ -111,7 +111,7 @@ redirect_from:
       </div>
       <div class="tl-project">
         <div class="tl-project__title">Agent Data Flywheel.</div>
-        <p>From deployment trajectories back into Seed/Doubao agent evaluation and environment.</p>
+        <p>From deployment trajectories back into Seed/Doubao agent evaluation and training environment.</p>
       </div>
     </div>
   </article>
