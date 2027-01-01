@@ -104,10 +104,14 @@ redirect_from:
         <div class="tl-title"><span class="tl-org">ByteDance-Seed</span><span class="tl-sep">·</span><span class="tl-role">Research Scientist Intern</span><span class="tl-sep">·</span><span class="tl-loc">San Jose, California</span></div>
         <time class="tl-date">05/2026 – 08/2026</time>
       </div>
-      <p class="tl-detail">Seed Agent Model-as-a-Service (MaaS) Team.<br>Data flywheel from deployment trajectories back into Seed/Doubao agent evaluation and environment.</p>
+      <p class="tl-detail">Seed Agent Model-as-a-Service (MaaS) Team.</p>
       <div class="tl-project">
         <div class="tl-project__title">Agent Behavior Benchmarks from Real-World Deployment Traces.</div>
         <p>I built <a href="https://arxiv.org/abs/2609.33295"><strong><em>TraceDance</em></strong></a> [ICLR 2027], an agent system that finds undesirable behaviors in real-world deployment traces and turns them into on-demand benchmarks, grading an LLM's next turn at the recorded decision point without reference answers. It is used to evaluate frontier agents.</p>
+      </div>
+      <div class="tl-project">
+        <div class="tl-project__title">Agent Data Flywheel.</div>
+        <p>From deployment trajectories back into Seed/Doubao agent evaluation and environment.</p>
       </div>
     </div>
   </article>
