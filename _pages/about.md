@@ -11,17 +11,12 @@ redirect_from:
   <div class="profile-hero__copy">
     <h1 class="profile-hero__name">Dehai Min &nbsp; 闵德海</h1>
     <p>I am a second-year CS Ph.D. student (Aug. 2025–) at <img src="../images/UIC_logo.svg" class="inline-logo" alt="UIC"> <a href="https://www.uic.edu/">University of Illinois Chicago (UIC)</a>, advised by Prof. <a href="https://scholar.google.com/citations?user=D0lL1r0AAAAJ">Philip S. Yu</a> (Fellow of ACM, IEEE and AAAS). I am currently a Student Researcher at <span class="nowrap"><img src="../images/microsoft.svg" class="inline-logo" alt="Microsoft"> <a href="https://www.microsoft.com/">Microsoft</a></span> CoreAI - GitHub Copilot team. Previously, I was a Research Scientist Intern at <span class="nowrap"><img src="../images/bytedance.svg" class="inline-logo" alt="ByteDance"> <a href="https://seed.bytedance.com/en/">ByteDance-Seed (USA)</a></span> - Agent MaaS Team in Summer 2026. I received my M.S. from Southeast University, advised by Prof. <a href="https://scholar.google.com/citations?user=1gw3LJQAAAAJ&hl=en">Guilin Qi</a>, and my B.S. from Hefei University. I am deeply grateful for the previous guidance from Prof. <a href="https://chenyuyou.me/">Chenyu You</a> from Stony Brook University.</p>
-  <p>My current research interests include:</p>
-  <ol>
-    <li><strong>Agent Trajectory Evaluation, Task Synthesis, Post-training</strong></li>
-    <li><strong>Retrieval-Augmented Generation (RAG) & Information Retrieval</strong></li>
-    <li><strong>Efficient LLMs & LLM Uncertainty Quantification</strong></li>
-  </ol>
-  <p>Previously, during my master's studies, I worked on LLMs with heterogeneous data (text, graphs, and tables).</p>
+    <p>My current research interests include:</p>
+    <ol>
+      <li><strong>Agent Trajectory Evaluation, Task and Environment Synthesis, Post-training</strong></li>
+      <li><strong>Retrieval-Augmented Generation (RAG) & Efficient LLMs</strong></li>
+    </ol>
     <p>I am always open to research discussions — feel free to reach out!</p>
-  </div>
-  <aside class="profile-hero__identity" aria-label="Photo and contact links">
-    <img class="profile-hero__avatar" src="../images/Blue_high.png" alt="Dehai Min">
     <nav class="profile-hero__socials" aria-label="Contact Dehai Min">
       <a class="social-btn" href="mailto:dmin10@uic.edu" aria-label="Email" title="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a>
       <a class="social-btn" href="https://scholar.google.com/citations?user=lVn0bHUAAAAJ" aria-label="Google Scholar" title="Google Scholar"><i class="fas fa-graduation-cap" aria-hidden="true"></i></a>
@@ -29,6 +24,9 @@ redirect_from:
       <a class="social-btn" href="https://twitter.com/qiezimin" aria-label="Twitter" title="Twitter"><i class="fab fa-x-twitter" aria-hidden="true"></i></a>
       <a class="social-btn" href="https://www.linkedin.com/in/dehai-min-b2822829b/" aria-label="LinkedIn" title="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
     </nav>
+  </div>
+  <aside class="profile-hero__identity" aria-label="Photo">
+    <img class="profile-hero__avatar" src="../images/Blue_high.png" alt="Dehai Min">
   </aside>
 </section>
 
@@ -106,7 +104,11 @@ redirect_from:
         <div class="tl-title"><span class="tl-org">ByteDance-Seed</span><span class="tl-sep">·</span><span class="tl-role">Research Scientist Intern</span><span class="tl-sep">·</span><span class="tl-loc">San Jose, California</span></div>
         <time class="tl-date">05/2026 – 08/2026</time>
       </div>
-      <p class="tl-detail">Seed Agent Model-as-a-Service (MaaS) Team.<br>Data flywheel from deployment trajectories back into Seed/Doubao agent evaluation and environment.<br>Research: <a href="https://arxiv.org/abs/2609.33295"><strong><em>TraceDance</em></strong></a> [ICLR 2027]</p>
+      <p class="tl-detail">Seed Agent Model-as-a-Service (MaaS) Team.<br>Data flywheel from deployment trajectories back into Seed/Doubao agent evaluation and environment.</p>
+      <div class="tl-project">
+        <div class="tl-project__title">Agent Behavior Benchmarks from Real-World Deployment Traces.</div>
+        <p>I built <a href="https://arxiv.org/abs/2609.33295"><strong><em>TraceDance</em></strong></a> [ICLR 2027], an agent system that finds undesirable behaviors in real-world deployment traces and turns them into on-demand benchmarks, grading an LLM's next turn at the recorded decision point without reference answers. It is used to evaluate frontier agents.</p>
+      </div>
     </div>
   </article>
 </div>

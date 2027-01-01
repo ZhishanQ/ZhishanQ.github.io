@@ -87,7 +87,7 @@ html { font-size: 14px; }
 .page__content h3 { margin: 1.7em 0 0.9em; padding: 0; border: 0; color: var(--ink-strong); font-size: 1.08em; font-weight: 700; letter-spacing: 0; text-transform: none; }
 .section-note { margin: -0.3em 0 0.9em; color: var(--muted); font-size: 0.93em; }
 
-/* Profile header: text on the left, photo with icon links on the right */
+/* Profile header: text with icon links on the left, photo on the right */
 .profile-hero { display: grid; grid-template-columns: minmax(0, 1fr) 12rem; align-items: start; gap: 2.4rem; margin-bottom: 0.4rem; }
 .page__content .profile-hero__name { margin: 0 0 0.9rem; color: var(--ink-strong); font-size: 2em; line-height: 1.1; letter-spacing: -0.02em; }
 .page__content .profile-hero__copy p { margin: 0 0 0.75em; }
@@ -95,7 +95,7 @@ html { font-size: 14px; }
 .page__content .profile-hero__copy > :last-child { margin-bottom: 0; }
 .profile-hero__identity { display: flex; flex-direction: column; align-items: center; }
 .page__content .profile-hero__avatar { display: block; width: 100%; margin: 0; border: 1px solid #e1e4e8; border-radius: 12px; box-shadow: 0 3px 12px rgba(36, 41, 46, 0.1); }
-.profile-hero__socials { display: flex; justify-content: center; gap: 0.4rem; margin-top: 0.85rem; }
+.profile-hero__socials { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 0.5rem; margin-top: 0.15rem; }
 .page__content .social-btn,
 .page__content .social-btn:visited { display: inline-flex; align-items: center; justify-content: center; width: 2rem; height: 2rem; border: 1px solid #dfe3e6; border-radius: 50%; color: #333; font-size: 0.95rem; text-decoration: none; transition: color 120ms ease, border-color 120ms ease, background 120ms ease; }
 .page__content .social-btn:hover,
@@ -118,6 +118,10 @@ html { font-size: 14px; }
 .tl-loc { color: var(--muted); }
 .tl-date { color: var(--muted); font-size: 0.92em; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .page__content .tl-detail { margin: 0.3rem 0 0; padding-left: 0.8rem; border-left: 2px solid #d9e4ef; color: #3a4149; font-size: 0.95em; line-height: 1.6; }
+/* A described project inside an internship: accent-colored title, then a short paragraph */
+.tl-project { margin-top: 0.7rem; padding-left: 0.8rem; border-left: 2px solid #d9e4ef; color: #3a4149; font-size: 0.95em; line-height: 1.6; }
+.tl-project__title { color: var(--accent); font-weight: 700; }
+.page__content .tl-project p { margin: 0; }
 
 /* Venue tags */
 .venue { display: inline-block; padding: 2px 8px; border-radius: 4px; font-size: 0.78em; font-weight: 600; line-height: 1.5; white-space: nowrap; }
