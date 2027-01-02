@@ -87,6 +87,12 @@ html { font-size: 14px; }
 .page__content h3 { margin: 1.7em 0 0.9em; padding: 0; border: 0; color: var(--ink-strong); font-size: 1.08em; font-weight: 700; letter-spacing: 0; text-transform: none; }
 .section-note { margin: -0.3em 0 0.9em; color: var(--muted); font-size: 0.93em; }
 
+/* Homepage only: the top bar just repeats the name shown in the header below, so hide it there
+   and give back the space that was reserved for it. Other pages keep the bar as their link home. */
+body:has(.profile-hero) { padding-top: 0; }
+body:has(.profile-hero) .masthead { display: none; }
+body:has(.profile-hero) #main { margin-top: 2.6em; }
+
 /* Profile header: text with icon links on the left, photo on the right */
 .profile-hero { display: grid; grid-template-columns: minmax(0, 1fr) 12rem; align-items: start; gap: 2.4rem; margin-bottom: 0.4rem; }
 .page__content .profile-hero__name { margin: 0 0 0.9rem; color: var(--ink-strong); font-size: 2em; line-height: 1.1; letter-spacing: -0.02em; }
