@@ -171,32 +171,6 @@ redirect_from:
   <div class="pub-authors">Yiming Tan*, <strong>Dehai Min</strong>*, Yu Li, Wenbo Li et al.</div>
 </article>
 
-<h3 id="selected-collaborative-publications">Selected Collaborative Publications</h3>
-
-<article class="pub">
-  <div class="pub-title"><a href="https://arxiv.org/abs/2607.08940">TSRouter: Dynamic Modality-Model Selection for Time Series Reasoning</a></div>
-  <div class="pub-meta"><span class="venue venue-pub">COLM 2026</span> <span class="topic topic-efficient">Model Routing</span> <span class="pub-links"><span class="pub-code"><a href="https://github.com/tianyi-lab/TSRouter">Code</a><span class="gh-stars" data-repo="tianyi-lab/TSRouter" title="GitHub stars">★ 10</span></span></span></div>
-  <div class="pub-authors">Fangxu Yu, Tao Feng, <strong>Dehai Min</strong>, Lu Cheng et al.</div>
-</article>
-
-<article class="pub">
-  <div class="pub-title"><a href="https://arxiv.org/abs/2602.10229">Latent Thoughts Tuning: Bridging Context and Reasoning with Fused Information in Latent Tokens</a></div>
-  <div class="pub-meta"><span class="venue venue-pub">ICML 2026</span> <span class="topic topic-efficient">Latent Reasoning</span> <span class="pub-links"><span class="pub-code"><a href="https://github.com/NeosKnight233/Latent-Thoughts-Tuning">Code</a><span class="gh-stars" data-repo="NeosKnight233/Latent-Thoughts-Tuning" title="GitHub stars">★ 11</span></span></span></div>
-  <div class="pub-authors">Weihao Liu, <strong>Dehai Min</strong>, Lu Cheng.</div>
-</article>
-
-<article class="pub">
-  <div class="pub-title"><a href="https://arxiv.org/abs/2601.03471">EpiQAL: Benchmarking Large Language Models in Epidemiological Question Answering for Enhanced Alignment and Reasoning</a></div>
-  <div class="pub-meta"><span class="venue venue-pub">EMNLP 2026</span> <span class="topic topic-eval">LLM Evaluation</span></div>
-  <div class="pub-authors">Mingyang Wei, <strong>Dehai Min</strong>, Zewen Liu, Yuzhang Xie et al.</div>
-</article>
-
-<article class="pub">
-  <div class="pub-title"><a href="https://arxiv.org/abs/2511.14159">MVI-Bench: A Comprehensive Benchmark for Evaluating Robustness to Misleading Visual Inputs in LVLMs</a></div>
-  <div class="pub-meta"><span class="venue venue-pub">ICML 2026</span> <span class="topic topic-eval">Multimodal Evaluation</span> <span class="pub-links"><span class="pub-code"><a href="https://github.com/chenyil6/MVI-Bench">Code</a><span class="gh-stars" data-repo="chenyil6/MVI-Bench" title="GitHub stars">★ 11</span></span></span></div>
-  <div class="pub-authors">Huiyi Chen, Jiawei Peng, <strong>Dehai Min</strong>, Changchang Sun et al.</div>
-</article>
-
 <h2 id="competitions">Competitions</h2>
 
 <p class="section-note">( I was an active participant in programming competitions during my undergraduate years. )</p>
